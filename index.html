@@ -117,6 +117,7 @@
     #gracias .g-folio { display: inline-block; margin: 4px 0 10px; padding: 2px 12px; border-radius: 6px; background: var(--negro); color: var(--lima); font-family: "Courier New", monospace; font-weight: 700; letter-spacing: 1.5px; }
     #gracias #btnNuevo { display: block; width: 100%; margin-top: 10px; padding: 12px; border: none; border-radius: 10px; background: var(--negro); color: var(--lima); font-size: 14px; font-weight: 700; letter-spacing: .6px; cursor: pointer; }
     @media (max-width: 600px) { .chips.c2 { grid-template-columns: 1fr; } }
+    .intro-preg { margin: 0 0 10px; font-size: 12px; font-weight: 700; line-height: 1.4; }
   </style>
 </head>
 <body>
@@ -125,7 +126,7 @@
   <div class="logo-card"><img src="data:image/png;base64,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" alt="BETA"></div>
   <div>
     <h2>ACONTECIMIENTO TRAUMÁTICO SEVERO</h2>
-    <p>REGISTRO CONFIDENCIAL</p>
+    <p>GUÍA DE REFERENCIA I · NOM-035 · REGISTRO CONFIDENCIAL</p>
   </div>
 </div>
 
@@ -143,6 +144,7 @@
       <h3>AVISO</h3>
       Este registro es para apoyarte. Responde con tranquilidad y con la mayor sinceridad posible; no hay respuestas buenas ni malas.
       Los campos marcados con <span class="req">*</span> son obligatorios.
+      Si todas tus respuestas de la Sección I son <b>NO</b>, no es necesario responder las demás secciones y no requieres una valoración clínica.
     </div>
 
     <div class="hint" id="listasEstado"></div>
@@ -157,7 +159,7 @@
             <input type="text" id="usuario" placeholder="ESCRIBE EL USUARIO" autocomplete="off" autocapitalize="characters" spellcheck="false">
           </div>
           <div>
-            <label for="nombres">NOMBRE(S) DEL COLABORADOR <span class="req">*</span></label>
+            <label for="nombres">NOMBRE COMPLETO <span class="req">*</span></label>
             <input type="text" id="nombres" readonly placeholder="SE LLENA CON EL USUARIO" autocomplete="off">
           </div>
           <div>
@@ -165,7 +167,7 @@
             <input type="text" id="entidad" data-combo="entidades" placeholder="ESCRIBE PARA BUSCAR..." autocomplete="off">
           </div>
           <div>
-            <label for="proyecto">PROYECTO <span class="req">*</span></label>
+            <label for="proyecto">EMPRESA / PROYECTO <span class="req">*</span></label>
             <input type="text" id="proyecto" readonly placeholder="SE LLENA CON EL USUARIO" autocomplete="off">
           </div>
           <div>
@@ -181,41 +183,68 @@
             <input type="email" id="correo" inputmode="email" autocomplete="off" spellcheck="false">
           </div>
           <div>
-            <label for="puesto">PUESTO QUE DESEMPEÑAS <span class="req">*</span></label>
+            <label for="puesto">PUESTO DE TRABAJO <span class="req">*</span></label>
             <input type="text" id="puesto" readonly placeholder="SE LLENA CON EL USUARIO" autocomplete="off">
           </div>
           <div>
             <label for="gerencia">GERENCIA DE ZONA A LA QUE PERTENECES</label>
             <input type="text" id="gerencia" data-combo="gerencias" placeholder="ESCRIBE PARA BUSCAR..." autocomplete="off">
           </div>
-        </div>
-        <div class="hint" id="colaboradoresEstado"></div>
-      </div>
-    </div>
-
-    <!-- ACONTECIMIENTO -->
-    <div class="sec">
-      <h3 class="sec-title">ACONTECIMIENTO</h3>
-      <div class="sec-body">
-        <div class="grid g2">
-          <div class="full">
-            <label>POR FAVOR INDICA, ¿CUÁL FUE EL ACONTECIMIENTO QUE HAS PRESENCIADO O SUFRIDO DURANTE TU JORNADA LABORAL? <span class="hint">(MARCA LOS QUE APLIQUEN)</span></label>
-            <div class="chips c2" id="chipsEvento"></div>
+          <div>
+            <label for="edad">EDAD <span class="req">*</span></label>
+            <input type="text" id="edad" inputmode="numeric" maxlength="2" autocomplete="off">
           </div>
           <div>
-            <label for="fecha_evento">FECHA DEL ACONTECIMIENTO <span class="req">*</span></label>
-            <input type="date" id="fecha_evento">
+            <label for="horario">HORARIO DE TRABAJO <span class="req">*</span></label>
+            <input type="text" id="horario" placeholder="EJ. 08:00 A 17:00" autocomplete="off">
           </div>
-          <div class="full">
-            <label for="descripcion">REALIZA LA DESCRIPCIÓN DEL EVENTO</label>
-            <textarea id="descripcion" rows="5"></textarea>
+          <div>
+            <label for="antiguedad">ANTIGÜEDAD <span class="req">*</span></label>
+            <input type="text" id="antiguedad" placeholder="EJ. 2 AÑOS 3 MESES" autocomplete="off">
+          </div>
+          <div>
+            <label for="sexo">SEXO <span class="req">*</span></label>
+            <select id="sexo"><option value="">— SELECCIONA —</option><option>HOMBRE</option><option>MUJER</option><option>PREFIERO NO DECIRLO</option></select>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- PREGUNTAS (se generan por grupos) -->
-    <div id="grupos"></div>
+    <!-- I. ACONTECIMIENTO TRAUMÁTICO SEVERO -->
+    <div class="sec">
+      <h3 class="sec-title">I.- ACONTECIMIENTO TRAUMÁTICO SEVERO</h3>
+      <div class="sec-body">
+        <p class="intro-preg">¿HAS PRESENCIADO O SUFRIDO ALGUNA VEZ, DURANTE O CON MOTIVO DEL TRABAJO, UN ACONTECIMIENTO COMO LOS SIGUIENTES? <span class="hint">(RESPONDE SÍ O NO EN CADA UNO)</span></p>
+        <div class="grid g2" id="acontecimientos"></div>
+      </div>
+    </div>
+
+    <div class="aviso hidden" id="avisoNo">
+      Todas tus respuestas de la Sección I son NO: no es necesario responder las demás secciones y no requieres una valoración clínica. Ya puedes enviar tu registro.
+    </div>
+
+    <!-- Solo aparece si alguna respuesta de la Sección I es SÍ -->
+    <div id="detalle" class="hidden">
+      <div class="sec">
+        <h3 class="sec-title">DATOS DEL ACONTECIMIENTO</h3>
+        <div class="sec-body">
+          <div class="grid g2">
+            <div>
+              <label for="fecha_evento">FECHA DEL ACONTECIMIENTO <span class="req">*</span></label>
+              <input type="date" id="fecha_evento">
+            </div>
+            <div class="full">
+              <label for="descripcion">REALIZA LA DESCRIPCIÓN DEL EVENTO</label>
+              <textarea id="descripcion" rows="5"></textarea>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- II, III y IV (se generan por grupos) -->
+      <div id="grupos"></div>
+    </div>
+
 
     <div class="btn-row">
       <button type="button" id="btnLimpiar">LIMPIAR</button>
@@ -238,20 +267,23 @@
 <script>
 // =============================================
 //  CONFIGURACIÓN
-//  LISTAS_URL: mismo Apps Script de Baja de Colaborador (listas y colaboradores).
-//  REGISTRO_URL: /exec del Apps Script que GUARDA el registro
-//              (Code_ats.gs → hoja ATS). Pégalo aquí al implementarlo.
+//  REGISTRO_URL: /exec de CODE.GS (script único). Guarda en la hoja REGISTRO_ATS (form "ats") y busca el USUARIO
+//              en su hoja USUARIOS para llenar nombre, proyecto, tienda y puesto. Pégalo aquí al implementarlo.
 //  WHATSAPP: destinatarios del aviso (teléfono a 10 dígitos). Vacío = sin aviso.
 //            El mensaje solo lleva folio, fecha y hora (nunca el contenido).
 //  MENSAJE: texto de tranquilidad que ve la persona al enviar.
 // =============================================
 var CONFIG = {
-  LISTAS_URL: "https://script.google.com/macros/s/AKfycbzOCWo7qvgm4-3dHudmWmplSfoTDRMrJFtqXAkDiIMgkzgdAy3_j7vQ_BJQgULgyO-_/exec",
-  REGISTRO_URL: "",
+  REGISTRO_URL: "https://script.google.com/macros/s/AKfycby-h_6ctLBjtAyJQy3PyB6941gOqGaUu__MB9rQOWz93NcBWlNh7rBvdr_2cwXHdNA/exec",   // <-- pega aquí el /exec de CODE.GS (script único; form "ats"). También llena los datos del USUARIO
   WHATSAPP: [
-    // { nombre: "NOMBRE", telefono: "5500000000" }
+    { nombre: "ADMINISTRACIÓN", telefono: "5518047768" }
   ],
   MENSAJE_TITULO: "Gracias por avisarnos. Tu registro fue recibido",
+  MENSAJE_SIN_EVENTO_TITULO: "Gracias por responder. Tu registro fue recibido",
+  MENSAJE_SIN_EVENTO: [
+    "De acuerdo con tus respuestas, no es necesario contestar más secciones y no requieres una valoración clínica.",
+    "Si en algún momento lo necesitas, puedes acercarte al área de Recursos Humanos."
+  ],
   MENSAJE: [
     "Lo que viviste es importante y lo que sientes es completamente válido. No estás solo(a): estamos para apoyarte.",
     "Tu información será tratada con respeto y de forma confidencial por el área correspondiente.",
@@ -259,40 +291,45 @@ var CONFIG = {
   ]
 };
 
-// Acontecimientos (lista de referencia NOM-035; ajústala si tu formato original es distinto)
-var EVENTOS = [
-  "ACCIDENTE QUE TENGA COMO CONSECUENCIA LA MUERTE, LA PÉRDIDA DE UN MIEMBRO O LESIONES GRAVES",
-  "ASALTOS",
-  "ACTOS VIOLENTOS QUE DERIVARON EN LESIONES GRAVES",
-  "SECUESTRO",
-  "AMENAZAS",
-  "CUALQUIER OTRO QUE PONGA EN RIESGO SU VIDA O SALUD, Y/O LA DE OTRAS PERSONAS"
+// I.- Acontecimiento traumático severo (Guía de Referencia I, NOM-035). Todas obligatorias.
+var ACONT = [
+  { id: "ac_accidente", corto: "ACCIDENTE CON MUERTE, PÉRDIDA DE UN MIEMBRO O LESIÓN GRAVE", t: "¿Accidente que tenga como consecuencia la muerte, la pérdida de un miembro o una lesión grave?" },
+  { id: "ac_asaltos",   corto: "ASALTOS", t: "¿Asaltos?" },
+  { id: "ac_violentos", corto: "ACTOS VIOLENTOS QUE DERIVARON EN LESIONES GRAVES", t: "¿Actos violentos que derivaron en lesiones graves?" },
+  { id: "ac_secuestro", corto: "SECUESTRO", t: "¿Secuestro?" },
+  { id: "ac_amenazas",  corto: "AMENAZAS", t: "¿Amenazas?" },
+  { id: "ac_otro",      corto: "OTRO QUE PONGA EN RIESGO LA VIDA O SALUD", t: "¿Cualquier otro que ponga en riesgo tu vida o salud, y/o la de otras personas?" }
 ];
 
-// Preguntas Sí/No agrupadas. req = obligatoria (según los asteriscos del formato)
+// II, III y IV. Solo se contestan si alguna respuesta de la Sección I es SÍ. Todas obligatorias en ese caso.
+// (Los id se conservan para no mover columnas existentes en la hoja.)
 var GRUPOS = [
-  { titulo: "RECUERDOS RECURRENTES", preguntas: [
-    { id: "rec_recuerdos", req: false, t: "¿Has tenido recuerdos recurrentes sobre el acontecimiento que te provocan malestares?" },
-    { id: "rec_suenos",    req: false, t: "¿Has tenido sueños de carácter recurrente sobre el acontecimiento que te produzcan malestar?" }
+  { titulo: "II.- RECUERDOS PERSISTENTES SOBRE EL ACONTECIMIENTO (DURANTE EL ÚLTIMO MES)", preguntas: [
+    { id: "rec_recuerdos", req: true, t: "¿Has tenido recuerdos recurrentes sobre el acontecimiento que te provocan malestares?" },
+    { id: "rec_suenos",    req: true, t: "¿Has tenido sueños de carácter recurrente sobre el acontecimiento, que te producen malestar?" }
   ]},
-  { titulo: "ESFUERZO POR EVITAR", preguntas: [
-    { id: "ev_evitar",  req: false, t: "¿Te has esforzado por evitar todo tipo de actividades, lugares o personas que motivan recuerdos del acontecimiento?" },
-    { id: "ev_recordar", req: false, t: "¿Has tenido dificultad para recordar alguna parte importante del evento?" }
+  { titulo: "III.- ESFUERZO POR EVITAR CIRCUNSTANCIAS PARECIDAS O ASOCIADAS AL ACONTECIMIENTO (DURANTE EL ÚLTIMO MES)", preguntas: [
+    { id: "ev_sentimientos", req: true, t: "¿Te has esforzado por evitar todo tipo de sentimientos, conversaciones o situaciones que te puedan recordar el acontecimiento?" },
+    { id: "ev_evitar",       req: true, t: "¿Te has esforzado por evitar todo tipo de actividades, lugares o personas que motivan recuerdos del acontecimiento?" },
+    { id: "ev_recordar",     req: true, t: "¿Has tenido dificultad para recordar alguna parte importante del evento?" },
+    { id: "af_interes",      req: true, t: "¿Ha disminuido tu interés en tus actividades cotidianas?" },
+    { id: "ev_alejado",      req: true, t: "¿Te has sentido alejado(a) o distante de los demás?" },
+    { id: "ev_expresar",     req: true, t: "¿Has notado que tienes dificultad para expresar tus sentimientos?" },
+    { id: "ev_futuro",       req: true, t: "¿Has tenido la impresión de que tu vida se va a acortar, que vas a morir antes que otras personas o que tienes un futuro limitado?" }
   ]},
-  { titulo: "AFECTACIÓN", preguntas: [
-    { id: "af_interes",    req: true, t: "¿Ha disminuido tu interés en tus actividades cotidianas?" },
-    { id: "af_dormir",     req: true, t: "¿Has tenido dificultad para dormir?" },
+  { titulo: "IV.- AFECTACIÓN (DURANTE EL ÚLTIMO MES)", preguntas: [
+    { id: "af_dormir",     req: true, t: "¿Has tenido dificultades para dormir?" },
     { id: "af_irritable",  req: true, t: "¿Has estado particularmente irritable o te han dado arranques de coraje?" },
     { id: "af_concentrar", req: true, t: "¿Has tenido dificultad para concentrarte?" },
-    { id: "af_alerta",     req: true, t: "¿Has estado nervioso(a) constantemente o en alerta?" },
-    { id: "af_sobresalto", req: true, t: "¿Te sobresaltas fácilmente por cualquier cosa?" }
+    { id: "af_alerta",     req: true, t: "¿Has estado nervioso(a) o constantemente en alerta?" },
+    { id: "af_sobresalto", req: true, t: "¿Te has sobresaltado fácilmente por cualquier cosa?" }
   ]}
 ];
 var PREGUNTAS = [];
 GRUPOS.forEach(function (g) { g.preguntas.forEach(function (p) { PREGUNTAS.push(p); }); });
 
-var REQUERIDOS = ["usuario", "nombres", "entidad", "proyecto", "telefono", "puesto", "fecha_evento"];
-var CAMPOS_TEXTO = ["usuario", "nombres", "entidad", "proyecto", "tienda", "telefono", "correo", "puesto", "gerencia", "descripcion"];
+var REQUERIDOS = ["usuario", "nombres", "entidad", "proyecto", "telefono", "puesto", "edad", "horario", "antiguedad", "sexo"];
+var CAMPOS_TEXTO = ["usuario", "nombres", "entidad", "proyecto", "tienda", "telefono", "correo", "puesto", "gerencia", "edad", "horario", "antiguedad", "sexo", "descripcion"];
 var FOLIO_ACTUAL = "";
 var TOKEN_ENVIO = "";
 
@@ -301,7 +338,7 @@ function pad(n) { return String(n).padStart(2, "0"); }
 function setStatus(msg, cls) { var el = $("statusMsg"); el.textContent = msg; el.className = cls || ""; }
 function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
-// ----- Listas (respaldo; se reemplazan con las de Sheets si LISTAS_URL responde) -----
+// ----- Listas (respaldo; se reemplazan con las de Sheets si REGISTRO_URL responde) -----
 var LISTAS = {
   entidades: ["AGUASCALIENTES","BAJA CALIFORNIA","BAJA CALIFORNIA SUR","CAMPECHE","CHIAPAS","CHIHUAHUA","CIUDAD DE MÉXICO","COAHUILA","COLIMA","DURANGO","ESTADO DE MÉXICO","GUANAJUATO","GUERRERO","HIDALGO","JALISCO","MICHOACÁN","MORELOS","NAYARIT","NUEVO LEÓN","OAXACA","PUEBLA","QUERÉTARO","QUINTANA ROO","SAN LUIS POTOSÍ","SINALOA","SONORA","TABASCO","TAMAULIPAS","TLAXCALA","VERACRUZ","YUCATÁN","ZACATECAS"],
   gerencias: []
@@ -336,7 +373,7 @@ function initCombo(inp) {
     dd.innerHTML = ""; idx = -1;
     if (!items.length) {
       var v = document.createElement("li"); v.className = "vacio";
-      v.textContent = l.length ? "SIN COINCIDENCIAS" : (CONFIG.LISTAS_URL ? "LA LISTA LLEGÓ VACÍA DESDE SHEETS: REVISA EL ENCABEZADO DE LA COLUMNA" : "LISTA NO CARGADA: FALTA CONFIGURAR LISTAS_URL EN EL CÓDIGO");
+      v.textContent = l.length ? "SIN COINCIDENCIAS" : (CONFIG.REGISTRO_URL ? "LA LISTA LLEGÓ VACÍA DESDE SHEETS: REVISA EL ENCABEZADO DE LA COLUMNA" : "LISTA NO CARGADA: FALTA CONFIGURAR REGISTRO_URL EN EL CÓDIGO");
       dd.appendChild(v); return;
     }
     items.forEach(function (o) {
@@ -381,7 +418,7 @@ function nuevoFolio() {
   $("folioDisplay").textContent = "SE ASIGNA AL ENVIAR";
   if (!CONFIG.REGISTRO_URL) return;
   $("folioDisplay").textContent = "ASIGNANDO...";
-  fetch(CONFIG.REGISTRO_URL + "?accion=folio").then(function (r) { return r.json(); }).then(function (d) {
+  fetch(CONFIG.REGISTRO_URL + "?accion=folio&form=ats").then(function (r) { return r.json(); }).then(function (d) {
     if (d && d.ok && d.folio) { FOLIO_ACTUAL = d.folio; $("folioDisplay").textContent = d.folio; }
     else $("folioDisplay").textContent = "SE ASIGNA AL ENVIAR";
   }).catch(function () { $("folioDisplay").textContent = "SE ASIGNA AL ENVIAR"; });
@@ -395,14 +432,31 @@ function pintarFechaHora() {
   $("fecha_evento").max = hoyISO();   // no se puede elegir una fecha futura
 }
 
-// ----- Acontecimientos (casillas) y preguntas Sí/No -----
-function renderEventos() {
-  var cont = $("chipsEvento"); cont.innerHTML = "";
-  EVENTOS.forEach(function (h) {
-    var l = document.createElement("label"); l.className = "chip";
-    var c = document.createElement("input"); c.type = "checkbox"; c.value = h;
-    l.appendChild(c); l.appendChild(document.createTextNode(" " + h)); cont.appendChild(l);
+// ----- I.- Acontecimientos (SÍ/NO) y detalle condicional -----
+function opcionesSN() { return '<option value="">— SELECCIONA —</option><option>SÍ</option><option>NO</option>'; }
+function renderAcontecimientos() {
+  var html = "";
+  ACONT.forEach(function (a) {
+    html += '<div class="preg"><label for="' + a.id + '">' + esc(a.t) + ' <span class="req">*</span></label>' +
+      '<select id="' + a.id + '">' + opcionesSN() + '</select></div>';
   });
+  $("acontecimientos").innerHTML = html;
+  ACONT.forEach(function (a) {
+    $(a.id).addEventListener("change", function () { this.classList.remove("campo-error"); actualizarDetalle(); });
+  });
+}
+function hayEvento() { return ACONT.some(function (a) { return $(a.id).value === "SÍ"; }); }
+function todoNo() { return ACONT.every(function (a) { return $(a.id).value === "NO"; }); }
+function vaciarDetalle() {
+  $("fecha_evento").value = ""; $("descripcion").value = "";
+  PREGUNTAS.forEach(function (p) { $(p.id).selectedIndex = 0; });
+  document.querySelectorAll("#detalle .campo-error").forEach(function (e) { e.classList.remove("campo-error"); });
+}
+function actualizarDetalle() {
+  var si = hayEvento();
+  $("detalle").classList.toggle("hidden", !si);
+  $("avisoNo").classList.toggle("hidden", !todoNo());
+  if (!si) vaciarDetalle();   // si ya no hay SÍ, no se envían respuestas viejas
 }
 function renderGrupos() {
   var cont = $("grupos"); cont.innerHTML = "";
@@ -421,29 +475,53 @@ function renderGrupos() {
   });
 }
 
-// ----- USUARIO: llena NOMBRE, PROYECTO, TIENDA y PUESTO (campo "colaboradores" de LISTAS_URL) -----
+// ----- USUARIO: llena NOMBRE, PROYECTO, TIENDA y PUESTO (hoja USUARIOS de CODE.GS; CODE.GS) -----
 var CAMPOS_USUARIO = ["nombres", "proyecto", "tienda", "puesto"];
-function aplicarUsuario() {
-  var c = COLABORADORES[norm($("usuario").value)];
+function llenarUsuario(c) {
   $("nombres").value  = c ? c.nombre : "";
   $("proyecto").value = c ? c.proyecto : "";
   $("tienda").value   = c ? c.tienda : "";
   $("puesto").value   = c ? c.puesto : "";
   if (c) ["usuario"].concat(CAMPOS_USUARIO).forEach(function (id) { $(id).classList.remove("campo-error"); });
 }
-$("usuario").addEventListener("change", aplicarUsuario);
+function aplicarUsuario() {            // solo con lo ya conocido (sin red)
+  llenarUsuario(COLABORADORES[norm($("usuario").value)]);
+}
+function buscarUsuarioRemoto() {       // consulta CODE.GS; devuelve una promesa
+  var v = norm($("usuario").value);
+  if (v.length < 3 || COLABORADORES[v] || !CONFIG.REGISTRO_URL) return Promise.resolve();
+  return fetch(CONFIG.REGISTRO_URL + "?accion=usuario&id=" + encodeURIComponent(v))
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (norm($("usuario").value) !== v) return;          // ya cambió lo escrito
+      var u = d && d.ok && d.usuario;
+      if (u) {
+        COLABORADORES[v] = {
+          usuario: String(u.id || v).toUpperCase(), nombre: String(u.nombre || "").toUpperCase(),
+          puesto: String(u.puesto || "").toUpperCase(), proyecto: String(u.empresa || "").toUpperCase(),
+          tienda: String(u.tienda || "").toUpperCase()
+        };
+        aplicarUsuario();
+      } else $("usuario").classList.add("campo-error");
+    })
+    .catch(function () {});
+}
+$("usuario").addEventListener("change", function () { aplicarUsuario(); buscarUsuarioRemoto(); });
 $("usuario").addEventListener("blur", function () {
   this.value = this.value.trim();
   aplicarUsuario();
-  if (this.value && !COLABORADORES[norm(this.value)]) this.classList.add("campo-error");
+  buscarUsuarioRemoto().then(function () {
+    var u = $("usuario");
+    if (u.value && !COLABORADORES[norm(u.value)] && (CONFIG.REGISTRO_URL ? true : Object.keys(COLABORADORES).length)) u.classList.add("campo-error");
+  });
 });
 $("usuario").addEventListener("input", function () {
   this.value = this.value.toUpperCase();
-  if (!COLABORADORES[norm(this.value)]) CAMPOS_USUARIO.forEach(function (id) { $(id).value = ""; });
+  this.classList.remove("campo-error");
+  if (!COLABORADORES[norm(this.value)]) llenarUsuario(null);
   else aplicarUsuario();
 });
 function procesarColaboradores(d) {
-  var st = $("colaboradoresEstado");
   COLABORADORES = {};
   (d && Array.isArray(d.colaboradores) ? d.colaboradores : []).forEach(function (c) {
     var k = norm(c.usuario);
@@ -456,11 +534,11 @@ function procesarColaboradores(d) {
       tienda:   String(c.tienda || "").trim().toUpperCase()
     };
   });
-  var n = Object.keys(COLABORADORES).length;
-  if (n) { st.textContent = "✔ " + n + " USUARIOS CARGADOS"; st.className = "hint est-ok"; aplicarUsuario(); }
-  else if (d && !("colaboradores" in d)) { st.textContent = "⚠ EL SCRIPT NO ENVÍA \"colaboradores\": ACTUALIZA Code_listas.gs Y VUELVE A IMPLEMENTAR"; st.className = "hint est-err"; }
-  else { st.textContent = "⚠ NO LLEGARON USUARIOS DESDE LA HOJA BD_RM: REVISA EL SCRIPT Y LOS ENCABEZADOS"; st.className = "hint est-err"; }
+  aplicarUsuario();
 }
+
+// ----- Edad -----
+$("edad").addEventListener("input", function () { this.value = this.value.replace(/\D/g, "").slice(0, 2); });
 
 // ----- Teléfono / correo -----
 $("telefono").addEventListener("input", function () { this.value = this.value.replace(/[^0-9+ ]/g, ""); });
@@ -469,20 +547,31 @@ function correoValido(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
 // ----- Carga de listas desde Google Sheets (vía Apps Script) -----
 function cargarListas() {
   var st = $("listasEstado");
-  if (!CONFIG.LISTAS_URL) { st.textContent = "⚠ LISTAS DE RESPALDO: FALTA CONFIGURAR LISTAS_URL"; st.className = "hint est-err"; return; }
+  if (!CONFIG.REGISTRO_URL) { st.textContent = "⚠ LISTAS DE RESPALDO: FALTA CONFIGURAR REGISTRO_URL"; st.className = "hint est-err"; return; }
   st.textContent = "CARGANDO LISTAS DESDE SHEETS..."; st.className = "hint";
-  fetch(CONFIG.LISTAS_URL).then(function (r) { return r.json(); }).then(function (d) {
+  fetch(CONFIG.REGISTRO_URL + "?accion=listas").then(function (r) { return r.json(); }).then(function (d) {
+    if (!d || !d.ok) {   // el script respondió, pero sin listas (p. ej. falta la hoja BASES): se usan las de respaldo
+      st.textContent = "LISTAS DE RESPALDO" + (d && d.error ? " (" + d.error + ")" : ""); st.className = "hint"; return;
+    }
     var vacias = [];
-    ["gerencias"].forEach(function (k) {
+    [].forEach(function (k) {   // la gerencia ya no es lista: viene de USUARIOS
+      
       if (Array.isArray(d[k]) && d[k].length) LISTAS[k] = d[k]; else vacias.push(k.toUpperCase());
     });
     if (Array.isArray(d.entidades) && d.entidades.length) LISTAS.entidades = d.entidades;
-    procesarColaboradores(d);
-    st.textContent = (vacias.length ? "⚠ LISTAS CARGADAS, PERO SIN DATOS EN: " + vacias.join(", ") : "✔ LISTAS ACTUALIZADAS DESDE SHEETS");
-    st.className = "hint " + (vacias.length ? "est-err" : "est-ok");
+    st.textContent = (vacias.length ? "⚠ LISTAS CARGADAS, PERO SIN DATOS EN: " + vacias.join(", ") : (d.entidades && d.entidades.length ? "✔ LISTAS ACTUALIZADAS DESDE SHEETS" : "LISTAS DE RESPALDO"));
+    st.className = "hint " + (vacias.length ? "est-err" : (d.entidades && d.entidades.length ? "est-ok" : ""));
   }).catch(function () {
-    st.textContent = "⚠ NO SE PUDO CARGAR SHEETS: REVISA LA URL /exec Y QUE LA IMPLEMENTACIÓN SEA PÚBLICA"; st.className = "hint est-err";
+    st.textContent = "⚠ NO SE PUDO CARGAR SHEETS: REVISA REGISTRO_URL (/exec de CODE.GS) Y QUE LA IMPLEMENTACIÓN SEA PÚBLICA"; st.className = "hint est-err";
   });
+}
+
+// ----- Gerencias: lista desplegable con los valores de la columna G de la hoja USUARIOS (CODE.GS ?accion=gerencias) -----
+function cargarGerencias() {
+  if (!CONFIG.REGISTRO_URL) return;
+  fetch(CONFIG.REGISTRO_URL + "?accion=gerencias").then(function (r) { return r.json(); }).then(function (d) {
+    if (d && d.ok && Array.isArray(d.gerencias)) LISTAS.gerencias = d.gerencias;
+  }).catch(function () {});
 }
 
 // ----- Validación -----
@@ -491,7 +580,12 @@ function validar() {
   var ok = true;
   document.querySelectorAll(".campo-error").forEach(function (e) { e.classList.remove("campo-error"); });
   REQUERIDOS.forEach(function (id) { if (!$(id).value.trim()) ok = marcar($(id)); });
-  PREGUNTAS.forEach(function (p) { if (p.req && !$(p.id).value) ok = marcar($(p.id)); });
+  ACONT.forEach(function (a) { if (!$(a.id).value) ok = marcar($(a.id)); });
+  if (hayEvento()) {                                   // II, III y IV solo si hubo acontecimiento
+    if (!$("fecha_evento").value.trim()) ok = marcar($("fecha_evento"));
+    PREGUNTAS.forEach(function (p) { if (!$(p.id).value) ok = marcar($(p.id)); });
+  }
+  if ($("edad").value.trim() && +$("edad").value < 14) ok = marcar($("edad"));
   if ($("usuario").value.trim() && !COLABORADORES[norm($("usuario").value)]) ok = marcar($("usuario"));
   if ($("telefono").value.trim() && $("telefono").value.replace(/\D/g, "").length < 10) ok = marcar($("telefono"));
   if ($("correo").value.trim() && !correoValido($("correo").value.trim())) ok = marcar($("correo"));
@@ -502,8 +596,38 @@ function validar() {
   return ok;
 }
 
+// ----- Envío al script con tiempo límite. Si la respuesta no llega (o llega ilegible) pero el registro sí se
+//       guardó, se recupera el folio consultando por TOKEN (accion=consultar), sin duplicar nada. -----
+function postRegistro(payload) {
+  var ctrl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+  var t = ctrl ? setTimeout(function () { ctrl.abort(); }, 45000) : null;
+  return fetch(CONFIG.REGISTRO_URL, {
+    method: "POST",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },   // evita el preflight de CORS
+    body: JSON.stringify(payload),
+    signal: ctrl ? ctrl.signal : undefined
+  })
+    .then(function (r) { return r.text(); })
+    .then(function (txt) { if (t) clearTimeout(t); return JSON.parse(txt); })
+    .catch(function (err) {
+      if (t) clearTimeout(t);
+      return new Promise(function (res) { setTimeout(res, 2500); }).then(function () {
+        return fetch(CONFIG.REGISTRO_URL + "?accion=consultar&form=" + encodeURIComponent(payload.form) + "&token=" + encodeURIComponent(payload.token))
+          .then(function (r) { return r.json(); })
+          .then(function (d) { if (d && d.ok && d.folio) return { ok: true, folio: d.folio, recuperado: true }; throw err; });
+      });
+    });
+}
 // ----- Envío -----
 function enviar() {
+  setStatus("", "");
+  if ($("usuario").value.trim() && !COLABORADORES[norm($("usuario").value)] && CONFIG.REGISTRO_URL) {
+    setStatus("Buscando usuario...", "");
+    buscarUsuarioRemoto().then(enviarYa); return;
+  }
+  enviarYa();
+}
+function enviarYa() {
   setStatus("", "");
   if (!validar()) { setStatus("⚠ Completa los campos obligatorios marcados en rojo.", "err"); return; }
   if (!CONFIG.REGISTRO_URL) { setStatus("⚠ Falta configurar REGISTRO_URL en el código.", "err"); return; }
@@ -511,24 +635,27 @@ function enviar() {
   var reg = {};
   CAMPOS_TEXTO.forEach(function (id) { reg[id] = $(id).value.trim(); });
   reg.correo = $("correo").value.trim().toLowerCase();
-  reg.fecha_evento = $("fecha_evento").value;                  // AAAA-MM-DD
+  var conEvento = hayEvento();
+  reg.fecha_evento = conEvento ? $("fecha_evento").value : "";   // AAAA-MM-DD
   var ev = [];
-  document.querySelectorAll("#chipsEvento input:checked").forEach(function (c) { ev.push(c.value); });
+  ACONT.forEach(function (a) { reg[a.id] = $(a.id).value; if ($(a.id).value === "SÍ") ev.push(a.corto); });
   reg.acontecimiento = ev.join(", ");
-  PREGUNTAS.forEach(function (p) { reg[p.id] = $(p.id).value; });
+  PREGUNTAS.forEach(function (p) { reg[p.id] = conEvento ? $(p.id).value : ""; });
+  // Total de respuestas SÍ por sección (para quien haga la valoración)
+  ["II", "III", "IV"].forEach(function (rom, i) {
+    reg["total_si_" + rom] = conEvento ? GRUPOS[i].preguntas.filter(function (p) { return $(p.id).value === "SÍ"; }).length : "";
+  });
+  var sinEvento = !conEvento;
+  // Todo campo vacío se guarda como NA en la hoja
+  Object.keys(reg).forEach(function (k) { if (String(reg[k]).trim() === "") reg[k] = "NA"; });
 
   $("btnEnviar").disabled = true;
   setStatus("Enviando...", "");
-  fetch(CONFIG.REGISTRO_URL, {
-    method: "POST",
-    headers: { "Content-Type": "text/plain;charset=utf-8" },   // evita el preflight de CORS
-    body: JSON.stringify({ accion: "registrar_ats", token: TOKEN_ENVIO, registro: reg })
-  })
-    .then(function (r) { return r.json(); })
+  postRegistro({ accion: "registrar", form: "ats", token: TOKEN_ENVIO, registro: reg })
     .then(function (d) {
       if (!d || !d.ok) throw new Error((d && d.error) || "Respuesta inválida del script");
       FOLIO_ACTUAL = d.folio; $("folioDisplay").textContent = d.folio;
-      mostrarGracias(d.folio);
+      mostrarGracias(d.folio, sinEvento);
     })
     .catch(function (err) {
       $("btnEnviar").disabled = false;
@@ -537,18 +664,18 @@ function enviar() {
 }
 
 // ----- Mensaje de tranquilidad + aviso opcional por WhatsApp (solo folio, fecha y hora) -----
-function mensajeWhatsApp(folio) {
+function mensajeWhatsApp(folio, sinEvento) {
   var d = new Date();
-  return "Se acaba de enviar un registro de acontecimiento traumático severo.\nFolio: " + folio +
+  return "Se acaba de enviar un registro de acontecimiento traumático severo (" + (sinEvento ? "SIN ACONTECIMIENTO" : "CON ACONTECIMIENTO") + ").\nFolio: " + folio +
     "\nFecha: " + d.toLocaleDateString("es-MX", { day: "2-digit", month: "2-digit", year: "numeric" }) +
     "\nHora: " + d.toLocaleTimeString("es-MX", { hour: "2-digit", minute: "2-digit" });
 }
-function mostrarGracias(folio) {
+function mostrarGracias(folio, sinEvento) {
   $("formContenido").classList.add("hidden");
-  $("gTitulo").textContent = CONFIG.MENSAJE_TITULO;
+  $("gTitulo").textContent = sinEvento ? CONFIG.MENSAJE_SIN_EVENTO_TITULO : CONFIG.MENSAJE_TITULO;
   $("gFolio").textContent = "FOLIO " + folio;
-  $("gTexto").innerHTML = CONFIG.MENSAJE.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("");
-  var texto = mensajeWhatsApp(folio), cont = $("waBotones");
+  $("gTexto").innerHTML = (sinEvento ? CONFIG.MENSAJE_SIN_EVENTO : CONFIG.MENSAJE).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("");
+  var texto = mensajeWhatsApp(folio, sinEvento), cont = $("waBotones");
   cont.innerHTML = "";
   CONFIG.WHATSAPP.forEach(function (w) {
     var b = document.createElement("button");
@@ -572,7 +699,7 @@ function reiniciar() {
   $("formContenido").classList.remove("hidden");
   document.querySelectorAll("#formContenido input, #formContenido textarea").forEach(function (e) { if (e.type !== "checkbox") e.value = ""; });
   document.querySelectorAll("#formContenido select").forEach(function (s) { s.selectedIndex = 0; });
-  document.querySelectorAll("#chipsEvento input").forEach(function (c) { c.checked = false; });
+  actualizarDetalle();
   document.querySelectorAll(".campo-error").forEach(function (e) { e.classList.remove("campo-error"); });
   $("btnEnviar").disabled = false;
   setStatus("", "");
@@ -583,7 +710,7 @@ function limpiar() { if (confirm("¿Limpiar el formulario para un nuevo registro
 $("btnEnviar").addEventListener("click", enviar);
 $("btnLimpiar").addEventListener("click", limpiar);
 nuevoFolio(); pintarFechaHora();
-renderEventos(); renderGrupos(); initCombos(); cargarListas();
+renderAcontecimientos(); renderGrupos(); initCombos(); cargarListas(); cargarGerencias();
 </script>
 <script src="recorrido.js"></script>
 </body>
